@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo User",
+      "email": "demo@shopeasy.com",
+      "password": "demo1234",
+      "avatar": "https://api.dicebear.com/7.x/thumbs/svg?seed=demo"
+    }
+  ],
+  "products": [
+    { "id": 1, "name": "Wireless Headphones", "price": 59.99, "category": "Electronics", "image": "https://picsum.photos/seed/head1/400/300", "rating": 4.5, "reviews": 128, "stock": 15, "description": "Premium wireless headphones with noise cancellation and 30hr battery life." },
+    { "id": 2, "name": "Running Shoes", "price": 89.99, "category": "Fashion", "image": "https://picsum.photos/seed/shoe1/400/300", "rating": 4.2, "reviews": 94, "stock": 8, "description": "Lightweight running shoes with responsive foam cushioning." },
+    { "id": 3, "name": "Coffee Mug", "price": 14.99, "category": "Kitchen", "image": "https://picsum.photos/seed/mug1/400/300", "rating": 4.8, "reviews": 312, "stock": 50, "description": "Ceramic mug that keeps your coffee hot for hours." },
+    { "id": 4, "name": "Backpack", "price": 45.00, "category": "Fashion", "image": "https://picsum.photos/seed/bag1/400/300", "rating": 4.3, "reviews": 76, "stock": 20, "description": "Durable 30L backpack with laptop compartment." },
+    { "id": 5, "name": "Desk Lamp", "price": 29.99, "category": "Home", "image": "https://picsum.photos/seed/lamp1/400/300", "rating": 4.1, "reviews": 55, "stock": 12, "description": "LED desk lamp with adjustable brightness and USB charging port." },
+    { "id": 6, "name": "Bluetooth Speaker", "price": 39.99, "category": "Electronics", "image": "https://picsum.photos/seed/spk1/400/300", "rating": 4.6, "reviews": 201, "stock": 18, "description": "Portable waterproof speaker with rich bass and 12hr playtime." },
+    { "id": 7, "name": "Water Bottle", "price": 19.99, "category": "Kitchen", "image": "https://picsum.photos/seed/btl1/400/300", "rating": 4.7, "reviews": 445, "stock": 60, "description": "Insulated stainless steel bottle, keeps drinks cold 24hrs." },
+    { "id": 8, "name": "Sunglasses", "price": 24.99, "category": "Fashion", "image": "https://picsum.photos/seed/sun1/400/300", "rating": 3.9, "reviews": 38, "stock": 25, "description": "UV400 polarized sunglasses with lightweight frame." },
+    { "id": 9, "name": "Smart Watch", "price": 129.99, "category": "Electronics", "image": "https://picsum.photos/seed/watch1/400/300", "rating": 4.4, "reviews": 167, "stock": 7, "description": "Fitness tracker with heart rate monitor and sleep tracking." },
+    { "id": 10, "name": "Throw Pillow", "price": 22.00, "category": "Home", "image": "https://picsum.photos/seed/pillow1/400/300", "rating": 4.0, "reviews": 89, "stock": 35, "description": "Soft velvet throw pillow, available in many colors." },
+    { "id": 11, "name": "Yoga Mat", "price": 34.99, "category": "Sports", "image": "https://picsum.photos/seed/yoga1/400/300", "rating": 4.5, "reviews": 210, "stock": 22, "description": "Non-slip eco-friendly yoga mat with alignment lines." },
+    { "id": 12, "name": "Protein Shaker", "price": 12.99, "category": "Sports", "image": "https://picsum.photos/seed/shaker1/400/300", "rating": 4.2, "reviews": 143, "stock": 40, "description": "BPA-free shaker with mixing ball and measurement markings." }
+  ],
+  "orders": [],
+  "wishlist": []
+}
